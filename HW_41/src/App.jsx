@@ -12,7 +12,7 @@ function App() {
 
   return (
     <div>
-      <h1>HW_41 — React: useState & useEffect</h1>
+      <h1>HW_41</h1>
 
       <Todo />
 
